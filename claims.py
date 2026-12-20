@@ -1,8 +1,3 @@
-#Group members:
-# Name : Juri Ahmed | ID: 4510502
-# Name : Zaina Eyad | ID: 252610330
-# Name : Shahad Mohamed | ID: 4510002
-
 class Claim:
     __id_counter = 301
     VALID_STATUSES = ["Pending", "Approved", "Rejected"]
